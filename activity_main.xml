@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+    <!-- Заголовок -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Привет!"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/subtitleText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Напиши что-нибудь и нажми кнопку"
+        android:textColor="#8A8A8A"
+        android:textSize="16sp" />
+
+    <!-- Поле ввода -->
+    <EditText
+        android:id="@+id/nameInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:background="#1A1A1A"
+        android:hint="Твой текст"
+        android:inputType="text"
+        android:minHeight="64dp"
+        android:padding="16dp"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#6E6E6E"
+        android:textSize="20sp" />
+
+    <!-- Большая кнопка -->
+    <Button
+        android:id="@+id/mainButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#1DE9B6"
+        android:minHeight="72dp"
+        android:text="Нажми меня"
+        android:textColor="#00201A"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Результат -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="20dp"
+        android:layout_weight="1">
+
+        <TextView
+            android:id="@+id/resultText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Здесь появится результат"
+            android:textColor="#E6E6E6"
+            android:textSize="18sp" />
+    </ScrollView>
+
+</LinearLayout>
